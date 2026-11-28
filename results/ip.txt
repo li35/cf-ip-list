@@ -1,20 +1,10 @@
-104.25.242.171:443#HKG-HK-Asia Pacific
-104.21.86.15:443#HKG-HK-Asia Pacific
-104.25.240.57:443#HKG-HK-Asia Pacific
-104.25.251.170:443#HKG-HK-Asia Pacific
-104.25.241.203:443#HKG-HK-Asia Pacific
-104.25.247.33:443#HKG-HK-Asia Pacific
-104.25.253.61:443#HKG-HK-Asia Pacific
-104.25.255.174:443#HKG-HK-Asia Pacific
-104.25.243.232:443#HKG-HK-Asia Pacific
-104.21.83.106:443#HKG-HK-Asia Pacific
-104.21.81.80:443#HKG-HK-Asia Pacific
-104.21.80.111:443#HKG-HK-Asia Pacific
-104.21.94.182:443#HKG-HK-Asia Pacific
-104.21.82.205:443#HKG-HK-Asia Pacific
-104.25.244.231:443#HKG-HK-Asia Pacific
-104.21.87.140:443#HKG-HK-Asia Pacific
-104.21.93.204:443#HKG-HK-Asia Pacific
-104.25.246.100:443#HKG-HK-Asia Pacific
-104.25.250.210:443#HKG-HK-Asia Pacific
-104.25.254.56:443#HKG-HK-Asia Pacific
+104.16.158.214:443#LAX-US-North America-Los Angeles
+104.17.25.98:443#LAX-US-North America-Los Angeles
+104.16.206.182:443#LAX-US-North America-Los Angeles
+104.17.10.134:443#LAX-US-North America-Los Angeles
+104.16.17.236:443#LAX-US-North America-Los Angeles
+104.16.151.176:443#LAX-US-North America-Los Angeles
+104.17.69.173:443#LAX-US-North America-Los Angeles
+104.17.53.72:443#LAX-US-North America-Los Angeles
+104.17.37.130:443#LAX-US-North America-Los Angeles
+104.17.114.235:443#LAX-US-North America-Los Angeles
